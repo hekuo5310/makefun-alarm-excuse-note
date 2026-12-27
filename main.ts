@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-// The submitted sentence, kept verbatim.
+// The submitted sentence, kept exactly as written.
 const line = "Dear boss: I rang at seven, he negotiated like a hostage, the snooze button caved twice, and I write this note because someone in this room must show leadership.";
 
 // Re-check the kit gate at runtime so a bad edit fails here, not later.
